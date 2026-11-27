@@ -81,6 +81,10 @@ Sample prompts tested with `gpt-oss-20b`:
 
 `remove the repo petarov/starghlist from the ai-dev list`
 
+# neverstarget
+
+Check [neverstarget](https://github.com/petarov/neverstarget), if you'd like to keep your starred lists in a GitHub repository and have them updated automatically.
+
 # License
 
 [MIT](LICENSE)
